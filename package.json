@@ -1,0 +1,1 @@
+{"name":"hermes-health","scripts":{"start":"node server.js"}}
